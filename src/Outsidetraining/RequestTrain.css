@@ -1,0 +1,1020 @@
+/* =======================================================
+   🌟 RequestTrain.css (Clean & Final Version)
+   ======================================================= */
+
+/* 🎯 พื้นหลังหลัก */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: #f9fafb;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.min-h-screen {
+  background-color: #f9fafb;
+  padding-top: 80px;
+}
+
+/* =======================================================
+   🧱 Layout Container
+   ======================================================= */
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  overflow-x: hidden;
+  margin-top: 80px;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 100%;
+  background-color: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  padding: 2rem 2.5rem;
+  margin: 0 auto;
+  overflow-x: hidden;
+}
+
+/* =======================================================
+   📋 Form Blocks
+   ======================================================= */
+fieldset.form-block {
+  border: 2px solid #e0e7ff;
+  border-radius: 10px;
+  padding: 2rem 1.5rem 1.5rem;
+  background-color: #ffffff;
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+legend.form-block-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #3743b8;
+  padding: 0 14px;
+  background-color: #ffffff;
+  border-radius: 6px;
+  position: relative;
+  top: -18px;
+  left: 14px;
+  display: inline-block;
+  z-index: 2;
+}
+
+legend.form-block-title::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #4f46e5 0%, #6d28d9 100%);
+  border-radius: 2px;
+}
+
+.form-block-note {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 16px;
+}
+
+/* =======================================================
+   🧩 Table Layout
+   ======================================================= */
+.form-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 16px 12px;
+  table-layout: fixed;
+  word-wrap: break-word;
+}
+
+.form-table td {
+  vertical-align: top;
+  padding: 8px;
+}
+
+/* =======================================================
+   🏷️ Labels
+   ======================================================= */
+.form-label {
+  display: block;
+  font-weight: 600;
+  color: #2f3a4c;
+  margin-bottom: 6px;
+}
+
+.form-label .required {
+  color: #ef4444;
+  margin-left: 3px;
+}
+
+/* =======================================================
+   🧠 Inputs / Select / Textarea
+   ======================================================= */
+.form-input,
+.form-select,
+textarea {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 15px;
+  border: 1.5px solid #d0d7de;
+  border-radius: 8px;
+  background-color: #ffffff;
+  transition: all 0.25s ease;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.form-input:focus,
+.form-select:focus,
+textarea:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 6px rgba(79, 70, 229, 0.4);
+  outline: none;
+}
+
+.pretty-input::placeholder {
+  color: #a0aec0;
+  font-size: 14px;
+}
+
+.required-field:invalid {
+  border-color: #dc2626;
+  background-color: #fff5f5;
+}
+
+.readonly {
+  background-color: #e8f5e9;
+  color: #444;
+}
+
+.wide-input {
+  min-height: 80px;
+  font-size: 16px;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+/* =======================================================
+   🎚 Toggle Buttons
+   ======================================================= */
+.toggle-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.toggle-button {
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  font-weight: 500;
+  background-color: #f9fafb;
+  color: #333;
+  transition: all 0.25s ease;
+}
+
+.toggle-button:hover {
+  background-color: #eef2ff;
+}
+
+.toggle-button input {
+  display: none;
+}
+
+.toggle-button.active {
+  background-color: #4f46e5;
+  color: #fff;
+  border-color: #4f46e5;
+}
+
+/* =======================================================
+   🗓 Date Range
+   ======================================================= */
+.date-range-block {
+  margin-bottom: 1rem;
+}
+
+.date-range-flex {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+@media (min-width: 640px) {
+  .date-range-flex {
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+  }
+}
+
+.separator {
+  color: #374151;
+  margin: 0 0.5rem;
+}
+
+/* =======================================================
+   💾 Buttons (รวมปุ่มทุกประเภท)
+   ======================================================= */
+.button-right {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+
+/* ✅ ปุ่มถัดไป */
+.next-button {
+  background-color: #2563eb;
+  color: #fff;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.3);
+  transition: all 0.25s ease;
+}
+
+.next-button:hover {
+  background-color: #1e40af;
+  box-shadow: 0 3px 8px rgba(30, 64, 175, 0.4);
+  transform: translateY(-1px);
+}
+
+.next-button:active {
+  background-color: #1d4ed8;
+  transform: translateY(1px);
+}
+
+/* ✅ ปุ่มบันทึกข้อมูล */
+.save-trainee-button {
+  background: linear-gradient(90deg, #16a34a, #22c55e);
+  color: white;
+  padding: 10px 28px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(22, 163, 74, 0.25);
+  transition: all 0.25s ease;
+  margin-top: 0.75rem;
+}
+
+.save-trainee-button:hover {
+  background: linear-gradient(90deg, #15803d, #16a34a);
+  box-shadow: 0 4px 10px rgba(22, 163, 74, 0.4);
+  transform: translateY(-1px);
+}
+
+.save-trainee-button:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 5px rgba(22, 163, 74, 0.3);
+}
+
+/* ✅ ปุ่มย้อนกลับ */
+.back-button {
+  background-color: #e5e7eb;
+  color: #374151;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.back-button:hover {
+  background-color: #d1d5db;
+}
+
+/* ✅ ปุ่มส่งคำร้อง */
+.submit-button {
+  background-color: #16a34a;
+  color: white;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 6px rgba(22, 163, 74, 0.3);
+}
+
+.submit-button:hover {
+  background-color: #15803d;
+  box-shadow: 0 3px 8px rgba(21, 128, 61, 0.4);
+}
+
+/* =======================================================
+   📂 File Upload
+   ======================================================= */
+.file-upload {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.upload-button {
+  padding: 0.5rem 1.5rem;
+  background-color: #6b7280;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.upload-button:hover {
+  background-color: #4b5563;
+}
+
+/* =======================================================
+   🧾 Lists (Trainee & Activity)
+   ======================================================= */
+.trainee-list,
+.activity-list {
+  margin-top: 1.5rem;
+}
+
+.trainee-list-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.trainee-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #e5e7eb;
+}
+
+.trainee-table th,
+.trainee-table td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.trainee-table th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+  color: #374151;
+}
+
+.trainee-table td {
+  color: #1f2937;
+}
+
+/* =======================================================
+   📱 Responsive Design
+   ======================================================= */
+@media (max-width: 1024px) {
+  .form-container {
+    padding: 1.5rem;
+  }
+
+  .form-table {
+    display: block;
+    overflow-x: auto;
+    width: 100%;
+  }
+
+  .form-table td {
+    min-width: 250px;
+  }
+}
+
+@media (max-width: 640px) {
+  .form-container {
+    padding: 1rem;
+  }
+
+  .form-block {
+    padding: 1rem;
+  }
+
+  .form-label {
+    font-size: 0.9rem;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+  }
+
+  .file-upload {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+/* =======================================================
+   ➕ ปุ่มเพิ่มช่วงวันที่อบรม
+   ======================================================= */
+   .add-date-range-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #eef2ff; /* ฟ้าอ่อน */
+    color: #3743b8; /* Skipper Blue */
+    padding: 10px 20px;
+    border: 1.5px solid #c7d2fe;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    margin-top: 10px;
+  }
+  
+  .add-date-range-button:hover {
+    background-color: #e0e7ff; /* ฟ้าเข้มขึ้นตอน hover */
+    border-color: #4f46e5;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 6px rgba(79, 70, 229, 0.2);
+  }
+  
+  .add-date-range-button:active {
+    background-color: #c7d2fe;
+    transform: translateY(1px);
+  }
+
+/* =======================================================
+   📅 Date Range Box (ตำแหน่งปุ่มลบพอดีขอบ)
+   ======================================================= */
+   .date-range-box {
+    position: relative; /* ✅ เพื่อวางปุ่มลบแบบ absolute */
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 18px 20px 22px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    transition: all 0.25s ease;
+  }
+  
+  .date-range-box:hover {
+    box-shadow: 0 4px 10px rgba(79, 70, 229, 0.08);
+  }
+  
+  /* หัวข้อช่วง */
+  .date-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1e3a8a;
+    margin-bottom: 12px;
+  }
+  
+  /* ปุ่มลบ: จัดมุมขวาบน */
+  .remove-date-button {
+    position: absolute;
+    top: 16px;
+    right: 18px;
+    background: #fee2e2; /* แดงอ่อน */
+    color: #b91c1c; /* แดงเข้ม */
+    font-size: 14px;
+    padding: 6px 12px;
+    border: 1px solid #fca5a5;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  
+  .remove-date-button:hover {
+    background: #fca5a5;
+    color: white;
+    border-color: #dc2626;
+    box-shadow: 0 2px 6px rgba(220, 38, 38, 0.2);
+  }
+  
+  /* กล่องวันที่ */
+  .date-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  
+  .date-field {
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 270px;
+  }
+  
+  .date-field .form-label {
+    font-size: 14px;
+    color: #1e3a8a;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  
+  .date-compact {
+    height: 38px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1.5px solid #d1d5db;
+    padding: 6px 10px;
+    transition: border-color 0.2s ease;
+  }
+  
+  .date-compact:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 4px rgba(79, 70, 229, 0.25);
+    outline: none;
+  }
+  
+  .date-separator {
+    color: #4f46e5;
+    font-weight: 600;
+    font-size: 15px;
+    min-width: 25px;
+    text-align: center;
+    margin-bottom: 6px;
+  }
+  
+  /* 📱 Responsive */
+  @media (max-width: 768px) {
+    .date-row {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 8px;
+    }
+  
+    .date-field {
+      flex: 1 1 100%;
+    }
+  
+    .date-separator {
+      display: none;
+    }
+  
+   /* ปุ่มลบช่วงนี้ — ปรับให้ชิดหัวข้อแต่ไม่ล้นขอบ */
+.remove-date-button {
+  position: absolute;
+  top: 12px;      /* ลดจาก 16px → ใกล้หัวข้อ */
+  right: 14px;    /* ลดจาก 18px → พอดีกรอบ */
+  background: #fee2e2;
+  color: #b91c1c;
+  font-size: 14px;
+  padding: 5px 10px;
+  border: 1px solid #fca5a5;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.remove-date-button:hover {
+  background: #fca5a5;
+  color: #fff;
+  border-color: #dc2626;
+  box-shadow: 0 2px 6px rgba(220, 38, 38, 0.2);
+}
+
+  }
+
+  .visit-extra-block {
+    background-color: #f9fafc;
+    border: 1px solid #d0d7e2;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 10px;
+  }
+  
+  .visit-section-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #2b3ef5;
+    margin-bottom: 10px;
+  }
+  
+  .form-group {
+    margin-bottom: 12px;
+  }
+  
+  .form-textarea {
+    width: 100%;
+    min-height: 80px;
+    resize: vertical;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.2s ease;
+  }
+  
+  .form-textarea:focus {
+    border-color: #3b4ef8;
+    box-shadow: 0 0 0 2px rgba(59, 78, 248, 0.2);
+    outline: none;
+  }
+  
+  .visit-extra-block {
+    background: #f9fafc;
+    border: 1px solid #d0d7e2;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 10px;
+  }
+  
+  .visit-section-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #2b3ef5;
+    margin-bottom: 10px;
+  }
+  
+  .form-group {
+    margin-bottom: 12px;
+  }
+  
+  .form-textarea {
+    width: 100%;
+    min-height: 80px;
+    resize: vertical;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.2s ease;
+  }
+  
+  .form-textarea:focus {
+    border-color: #3b4ef8;
+    box-shadow: 0 0 0 2px rgba(59, 78, 248, 0.2);
+    outline: none;
+  }
+  .visit-extra-block {
+    background: #f9fafc;
+    border: 1px solid #d0d7e2;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 10px;
+    animation: fadeIn 0.3s ease;
+  }
+  
+  .visit-section-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #2b3ef5;
+    margin-bottom: 10px;
+  }
+  
+  .form-group {
+    margin-bottom: 12px;
+  }
+  
+  .form-textarea {
+    width: 100%;
+    min-height: 80px;
+    resize: vertical;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.2s ease;
+  }
+  
+  .form-textarea:focus {
+    border-color: #3b4ef8;
+    box-shadow: 0 0 0 2px rgba(59, 78, 248, 0.2);
+    outline: none;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-5px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+    
+ /* =======================================================
+   👥 Inline Trainee Form — Fixed One-Line Layout
+   ======================================================= */
+.trainee-form-inline {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: 1rem;
+  flex-wrap: nowrap; /* ✅ ห้ามตัดบรรทัด */
+}
+
+/* ✅ ช่องรหัสพนักงาน (แคบลงให้สมดุล) */
+.trainee-form-inline .form-group:first-child {
+  flex: 0 0 280px; /* ปรับขนาดพอดี */
+}
+
+/* ✅ ช่องทั่วไป */
+.trainee-form-inline .form-group {
+  flex: 0 0 200px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ✅ ช่องค่าลงทะเบียน */
+.trainee-form-inline .form-group.tiny {
+  flex: 0 0 120px;
+}
+
+/* ✅ ปุ่มบันทึก */
+.trainee-form-inline .form-group.button {
+  flex: 0 0 auto;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+/* ✅ แก้ EmployeeSelector input ภายใน */
+.trainee-form-inline .form-group input[type="text"],
+.trainee-form-inline .form-group select,
+.trainee-form-inline .form-group input[type="number"] {
+  width: 100%;
+  min-width: 0; /* ✅ ป้องกันขยายเต็มบรรทัด */
+  box-sizing: border-box;
+}
+
+/* 📱 Responsive สำหรับจอเล็ก */
+@media (max-width: 1200px) {
+  .trainee-form-inline {
+    flex-wrap: wrap; /* ✅ ให้ตัดบรรทัดเมื่อจอแคบ */
+  }
+
+  .trainee-form-inline .form-group {
+    flex: 1 1 45%;
+  }
+
+  .trainee-form-inline .form-group:first-child {
+    flex: 1 1 100%;
+  }
+
+  .trainee-form-inline .form-group.button {
+    width: 100%;
+    justify-content: flex-start;
+    margin-top: 10px;
+  }
+}
+
+/* =========================
+   ตารางรายชื่อผู้เข้าอบรม
+   ========================= */
+   .trainee-table,
+   .budget-table {
+     width: 100%;
+     border-collapse: collapse;
+     margin-top: 16px;
+     font-size: 14px;
+     background: #fff;
+     border-radius: 8px;
+     overflow: hidden;
+     box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+   }
+   
+   .trainee-table th,
+   .budget-table th {
+     background: #2d4be6;
+     color: #fff;
+     padding: 10px 12px;
+     text-align: center;
+     font-weight: 600;
+     white-space: nowrap;
+   }
+   
+   .trainee-table td,
+   .budget-table td {
+     padding: 8px 12px;
+     border-bottom: 1px solid #e7e7e7;
+     text-align: center;
+   }
+   
+   .trainee-table tr:hover,
+   .budget-table tr:hover {
+     background: #f5f8ff;
+   }
+   
+   /* ตัวเลขจัดชิดขวา */
+   .text-right {
+     text-align: right !important;
+   }
+   
+   /* สีค่าเงินคงเหลือ */
+   .budget-positive {
+     color: #0a8d24;
+     font-weight: 600;
+   }
+   
+   .budget-negative {
+     color: #d90000;
+     font-weight: 600;
+   }
+   
+   /* Dropdown ในตาราง */
+   .budget-table select {
+     padding: 6px;
+     border-radius: 6px;
+     border: 1px solid #d1d1d1;
+     background: #fff;
+     cursor: pointer;
+   }
+   
+   /* หัวข้อ "ข้อมูลงบประมาณ" */
+   .budget-title {
+     margin-top: 24px;
+     font-size: 18px;
+     font-weight: 600;
+     color: #c0392b;
+     display: flex;
+     align-items: center;
+     gap: 6px;
+   }
+   .budget-title::before {
+     content: "📌";
+   }
+
+   /* ปุ่มแบบ modern */
+   .btn-edit,
+   .btn-mail,
+   .btn-delete {
+     display: inline-flex;
+     align-items: center;
+     gap: 6px; /* ระยะระหว่างไอคอนและข้อความ */
+     padding: 6px 14px;
+     border-radius: 6px;
+     border: none;
+     font-size: 13px;
+     cursor: pointer;
+     transition: all 0.25s ease;
+     color: white;
+     white-space: nowrap;
+   }
+   
+   /* ปุ่มแก้ไข */
+   .btn-edit {
+     background: #3b82f6;
+   }
+   .btn-edit:hover {
+     background: #2563eb;
+   }
+   
+   /* ปุ่มส่งเมล */
+   .btn-mail {
+     background: #6d28d9;
+   }
+   .btn-mail:hover {
+     background: #5b21b6;
+   }
+   
+   /* ปุ่มลบ */
+   .btn-delete {
+     background: #dc2626;
+   }
+   .btn-delete:hover {
+     background: #b91c1c;
+   }
+   
+   /* Checkbox */
+   .check-input {
+     width: 18px;
+     height: 18px;
+     cursor: pointer;
+   }
+   
+   /* ===== Activity 2 Columns Layout ===== */
+.activity-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 24px;
+  margin-top: 10px;
+}
+
+.activity-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ปุ่มเต็มแถว */
+.activity-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .activity-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .activity-actions {
+    justify-content: center;
+  }
+}
+/* =========================
+   Activity Form Layout
+   จัดแบบตารางด้วย CSS Grid
+========================= */
+
+.activity-grid {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;              /* ระยะห่างระหว่างบรรทัด */
+}
+
+/* แถวทั่วไป */
+.activity-row {
+  width: 100%;
+}
+
+/* บรรทัดที่ 1: 3 ช่องเท่ากัน */
+.activity-row-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; /* 3 คอลัมน์ */
+  gap: 14px;                          /* ระยะห่างระหว่างช่อง */
+  align-items: start;
+}
+
+/* บรรทัดที่ 2-3: เต็มแถว */
+.activity-row-full {
+  display: block;
+}
+
+/* ปุ่มบันทึก */
+.activity-actions {
+  display: flex;
+  justify-content: flex-end;  /* ถ้าต้องการชิดขวา */
+  /* justify-content: center;  ถ้าต้องการกึ่งกลาง */
+  /* justify-content: flex-start; ถ้าต้องการชิดซ้าย */
+  margin-top: 6px;
+}
+
+/* ถ้าจอเล็ก ให้ 3 ช่องแตกลง */
+@media (max-width: 900px) {
+  .activity-row-3 {
+    grid-template-columns: 1fr;
+  }
+}
+.btn-delete {
+  background: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.btn-delete:hover {
+  background: #b02a37;
+}
+.submit-wrapper {
+  display: flex;
+  justify-content: center;   /* กึ่งกลางแนวนอน */
+  align-items: center;       /* กึ่งกลางแนวตั้ง (เผื่อกรณีมีหลายปุ่ม) */
+  margin-top: 24px;
+}
+
+.btn-submit {
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px solid #16a34a;
+  background-color: #16a34a;
+  color: #ffffff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background-color: #15803d;
+  border-color: #15803d;
+}
+
+.btn-submit:active {
+  transform: translateY(1px);
+}

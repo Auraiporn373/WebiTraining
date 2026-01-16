@@ -1,0 +1,144 @@
+/* 🌈 พื้นหลังและโครงสร้างหลัก */
+body {
+  font-family: 'Prompt', sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #f9fafc 0%, #e6ebf2 100%);
+  color: #1e293b;
+}
+
+/* ✅ Container หลัก */
+.app-container {
+  display: flex;
+  justify-content: center;   /* จัดแนวนอน */
+  align-items: center;       /* จัดแนวตั้ง */
+  height: 100vh;             /* เต็มความสูงจอ */
+  background: linear-gradient(135deg, #f9fafc 0%, #e6ebf2 100%);
+  padding: 0 190px;          /* ห่างขอบซ้ายขวา ≈ 5 ซม. */
+}
+
+
+/* ✅ Layout ของ Grid ปุ่ม */
+ 
+
+/* ✅ ปุ่มการ์ด */
+.button-card {
+  /* ❌ ลบ background สีฟ้าที่ fix */
+  /* background: linear-gradient(135deg, #3b82f6, #2563eb); */
+
+  /* ✅ แค่คงสไตล์พื้นฐาน */
+  border-radius: 1.5rem;
+  padding: 2.75rem 2rem;
+  min-height: 200px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  transition: all 0.35s ease;
+  animation: fadeIn 0.6s ease forwards;
+}
+
+
+.button-card:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+/* ✅ เอฟเฟกต์แสงนุ่มเมื่อ hover */
+.button-card::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at center, rgba(255,255,255,0.2), transparent 70%);
+  transform: scale(0);
+  transition: transform 0.6s ease;
+  z-index: 0;
+}
+.button-card:hover::before {
+  transform: scale(1);
+}
+
+/* ✅ ไอคอน */
+.button-icon {
+  font-size: 6rem; /* 🔹 ขยายจาก 4.5 → 6rem (ใหญ่ขึ้นชัดเจน) */
+  margin-bottom: 1rem;
+  filter: drop-shadow(0 0 10px rgba(255,255,255,0.4));
+  transition: transform 0.3s ease;
+  z-index: 2;
+}
+
+.button-card:hover .button-icon {
+  transform: scale(1.2);
+}
+
+/* ✅ ข้อความในปุ่ม */
+.button-label {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  text-align: center;
+  z-index: 2;
+}
+
+.button-subtitle {
+  font-size: 1rem;
+  opacity: 0.9;
+  text-align: center;
+  z-index: 2;
+}
+
+/* ✅ Animation ปรากฏทีละปุ่ม */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 🔹 สองคอลัมน์แนวนอน */
+  gap: 76px;                /* ≈ 2 ซม. */
+  width: 100%;
+  margin: 0 auto;
+  padding-left: 190px;      /* ≈ 5 ซม. */
+  padding-right: 190px;     /* ≈ 5 ซม. */
+  justify-content: center;
+  align-items: center;
+}
+
+/* ✅ Responsive */
+@media (max-width: 1024px) {
+  .button-grid {
+    padding-left: 3rem;
+    padding-right: 3rem;
+    gap: 2rem;
+  }
+}
+@media (max-width: 640px) {
+  .button-grid {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 16px;
+    padding: 15px;
+  }
+
+  .button-card {
+    padding: 20px;
+    min-height: 160px;
+  }
+
+  .button-icon {
+    font-size: 3rem;
+  }
+
+  .button-label {
+    font-size: 1rem;
+  }
+
+  .button-subtitle {
+    font-size: 0.9rem;
+  }
+}

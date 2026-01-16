@@ -1,0 +1,220 @@
+/* src/pages/TrainApprover.css */
+
+.ta-page {
+  padding: 16px;
+  padding-top: 88px; /* ✅ กัน Navbar ทับ (ปรับเลขได้) */
+}
+
+@media (min-width: 768px) {
+  .ta-page {
+    padding: 24px;
+    padding-top: 96px; /* ✅ จอใหญ่ */
+  }
+}
+
+  
+  .ta-header {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  
+  @media (min-width: 768px) {
+    .ta-header {
+      flex-direction: row;
+      align-items: flex-end;
+      justify-content: space-between;
+    }
+  }
+  
+  .ta-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+  }
+  
+  .ta-subtitle {
+    font-size: 13px;
+    color: #6b7280;
+    margin-top: 4px;
+  }
+  
+  .ta-count {
+    font-size: 13px;
+    color: #4b5563;
+  }
+  
+  .ta-count b {
+    color: #111827;
+  }
+  
+  .ta-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+    padding: 14px;
+    margin-bottom: 14px;
+  }
+  
+  .ta-filter-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  @media (min-width: 768px) {
+    .ta-filter-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+  
+  .ta-field label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 6px;
+  }
+  
+  .ta-input,
+  .ta-select {
+    width: 100%;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 14px;
+    outline: none;
+    background: #fff;
+    transition: box-shadow .15s, border-color .15s;
+  }
+  
+  .ta-input:focus,
+  .ta-select:focus {
+    border-color: #7c3aed;
+    box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.15);
+  }
+  
+  .ta-actions {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .ta-btn {
+    border: 1px solid #e5e7eb;
+    background: #fff;
+    padding: 9px 12px;
+    border-radius: 10px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background .15s, transform .05s;
+  }
+  
+  .ta-btn:hover {
+    background: #f9fafb;
+  }
+  
+  .ta-btn:active {
+    transform: translateY(1px);
+  }
+  
+  /* Table */
+  .ta-table-wrap {
+    overflow: hidden;
+    border-radius: 14px;
+    border: 1px solid #e5e7eb;
+    background: #fff;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+  }
+  
+  .ta-table-scroll {
+    overflow: auto;
+  }
+  
+  .ta-table {
+    width: 100%;
+    min-width: 1100px;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  
+  .ta-table thead th {
+    background: #f9fafb;
+    color: #4b5563;
+    text-align: left;
+    font-weight: 700;
+    padding: 12px 12px;
+    border-bottom: 1px solid #e5e7eb; 
+    top: 0;
+    z-index: 1;
+  }
+  
+  .ta-table tbody td {
+    padding: 12px 12px;
+    border-top: 1px solid #eef2f7;
+    vertical-align: top;
+    color: #111827;
+  }
+  
+  .ta-table tbody tr:hover {
+    background: #f9fafb;
+  }
+  
+  .ta-empty {
+    text-align: center;
+    color: #6b7280;
+    padding: 18px 12px;
+  }
+  
+  /* Link RequestNo */
+  .ta-link {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 700;
+  }
+  
+  .ta-link:hover {
+    text-decoration: underline;
+  }
+  
+  /* Status pill */
+  .ta-pill {
+    display: inline-block;
+    border: 1px solid #e5e7eb;
+    background: #fff;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    color: #374151;
+  }
+  
+  /* Due */
+  .ta-due {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  
+  .ta-due-sub {
+    font-size: 12px;
+    color: #6b7280;
+  }
+  
+  .ta-urgent {
+    color: #dc2626;
+    font-weight: 800;
+  }
+  
+  .ta-urgent-sub {
+    color: #dc2626;
+    font-size: 12px;
+  }
+  
+  /* Responsive helper */
+  .ta-muted {
+    color: #6b7280;
+  }
+  

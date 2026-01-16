@@ -1,0 +1,57 @@
+.outside-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f4ff 0%, #e6ebf2 100%);
+  padding-top: 80px; /* เว้นให้ Navbar fixed ด้านบน */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 20px;
+}
+
+/* รูปปรับพอดีจอ */
+.flow-image {
+  width: 100%;       /* ใช้เต็มจอแนวนอน */
+  max-width: 1200px; /* ถ้าจอใหญ่เกิน คุมไม่ให้ขยายเกินนี้ */
+  height: auto;      /* รักษาอัตราส่วน */
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  object-fit: contain; /* ปรับให้ภาพไม่บิด */
+}
+
+/* กล่องข้อความกลางหน้า */
+.welcome-card {
+  background: #ffffffcc; /* glass effect */ 
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.welcome-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+/* หัวข้อ */
+.welcome-card h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 16px;
+}
+
+/* ข้อความรอง */
+.welcome-card p {
+  font-size: 1.1rem;
+  color: #4b5563;
+  line-height: 1.6;
+}
